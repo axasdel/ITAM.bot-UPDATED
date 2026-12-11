@@ -1,0 +1,8 @@
+# Исключить .env файлы
+.env
+.env.local
+.env*.local
+__pycache__/
+/campus/*.sqlite3*
+/.venv/
+/.campus-run/
